@@ -126,7 +126,7 @@ if __name__ == '__main__':
     parser.add_argument('archive', type=Path)
     parser.add_argument('--seed', type=Path, required=True)
     parser.add_argument('--state-dir', type=Path, required=True)
-    parser.add_argument('--repository', default='ufo-files/homepage')
+    parser.add_argument('--repository', default='starpeopleai/homepage')
     parser.add_argument('--branch', default='live-inventory')
     parser.add_argument('--interval', type=int, default=REFRESH_INTERVAL, help='Seconds between source checks and successful publications (default: daily)')
     run(parser.parse_args())
