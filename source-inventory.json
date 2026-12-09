@@ -1,6 +1,6 @@
 {
   "schema": "ufo-files-source-inventory/v1",
-  "generatedAt": "2026-12-08T13:29:50.720583+00:00",
+  "generatedAt": "2026-12-09T08:43:22.895868+00:00",
   "definition": "Archived content files, including scans and alternate formats; excludes metadata, logs, ZIP bundles, and partial downloads.",
   "completionRule": "Every archived content file has a nonempty machine-readable output with matching source path and byte size. This is processing coverage, not a content accuracy certification.",
   "sources": [
@@ -14,7 +14,7 @@
       "extensions": {
         ".pdf": 11
       },
-      "checkedAt": "2026-12-08T06:00:00.265277+00:00"
+      "checkedAt": "2026-12-09T06:00:08.656297+00:00"
     },
     {
       "name": "American-Alchemy",
@@ -26,27 +26,32 @@
       "extensions": {
         ".mp4": 153
       },
-      "checkedAt": "2026-12-08T05:55:31.364936+00:00"
+      "checkedAt": "2026-12-09T05:55:51.412305+00:00"
     },
     {
       "name": "Archives-for-the-Unexplained",
-      "totalFiles": 49621,
-      "verifiedProcessedFiles": 47034,
-      "outputFiles": 105543,
+      "totalFiles": 155013,
+      "verifiedProcessedFiles": null,
+      "outputFiles": 134333,
       "processingComplete": false,
       "outputReadErrors": 0,
       "extensions": {
-        ".doc": 83,
-        ".docx": 559,
+        ".csv": 3,
+        ".doc": 769,
+        ".docx": 670,
         ".html": 1,
-        ".jpg": 1260,
-        ".mp4": 1,
-        ".pdf": 22160,
-        ".png": 58,
-        ".txt": 25429,
-        ".xlsx": 70
+        ".jpeg": 4,
+        ".jpg": 31271,
+        ".mov": 2,
+        ".mp3": 595,
+        ".mp4": 5,
+        ".pdf": 85888,
+        ".png": 363,
+        ".txt": 35326,
+        ".xls": 28,
+        ".xlsx": 88
       },
-      "checkedAt": "2026-12-08T05:00:38.566831+00:00"
+      "checkedAt": "2026-12-09T05:04:52.398318+00:00"
     },
     {
       "name": "Area52-Investigations",
@@ -58,7 +63,7 @@
       "extensions": {
         ".mp4": 132
       },
-      "checkedAt": "2026-12-08T06:05:00.152411+00:00"
+      "checkedAt": "2026-12-09T06:06:06.707132+00:00"
     },
     {
       "name": "Argentina-CIAE-CEFAE",
@@ -72,7 +77,7 @@
         ".html": 1,
         ".pdf": 13
       },
-      "checkedAt": "2026-12-08T06:01:52.623443+00:00"
+      "checkedAt": "2026-12-09T06:02:04.655506+00:00"
     },
     {
       "name": "Black-Vault-UFO",
@@ -96,7 +101,7 @@
         ".wmv": 5,
         ".xlsx": 1
       },
-      "checkedAt": "2026-12-08T08:31:31.314440+00:00"
+      "checkedAt": "2026-12-09T08:43:22.895868+00:00"
     },
     {
       "name": "Brazil-Government-UAP",
@@ -113,19 +118,19 @@
         ".pdf": 262,
         ".png": 59
       },
-      "checkedAt": "2026-12-08T07:18:29.766696+00:00"
+      "checkedAt": "2026-12-09T07:20:57.456733+00:00"
     },
     {
       "name": "Canada-Library-and-Archives-UFO",
       "totalFiles": 1965,
       "verifiedProcessedFiles": null,
-      "outputFiles": 867,
+      "outputFiles": 1130,
       "processingComplete": false,
       "outputReadErrors": 0,
       "extensions": {
         ".jpg": 1965
       },
-      "checkedAt": "2026-12-08T05:53:49.789725+00:00"
+      "checkedAt": "2026-12-09T05:54:00.795255+00:00"
     },
     {
       "name": "Chile-SEFAA",
@@ -138,7 +143,7 @@
         ".html": 113,
         ".pdf": 1350
       },
-      "checkedAt": "2026-12-08T08:05:36.141816+00:00"
+      "checkedAt": "2026-12-09T08:13:33.955241+00:00"
     },
     {
       "name": "DOE-NNSA-UAP-UFO",
@@ -148,7 +153,7 @@
       "processingComplete": false,
       "outputReadErrors": 0,
       "extensions": {},
-      "checkedAt": "2026-12-08T05:53:34.608023+00:00"
+      "checkedAt": "2026-12-09T05:53:40.563812+00:00"
     },
     {
       "name": "DPIArchive",
@@ -160,7 +165,7 @@
       "extensions": {
         ".pdf": 3496
       },
-      "checkedAt": "2026-12-08T08:09:45.420580+00:00"
+      "checkedAt": "2026-12-09T08:21:16.801446+00:00"
     },
     {
       "name": "FBI-Vault-UFO",
@@ -172,7 +177,7 @@
       "extensions": {
         ".pdf": 16
       },
-      "checkedAt": "2026-12-08T06:01:57.663865+00:00"
+      "checkedAt": "2026-12-09T06:02:09.735747+00:00"
     },
     {
       "name": "France-GEIPAN",
@@ -213,7 +218,7 @@
         ".html": 1,
         ".pdf": 31
       },
-      "checkedAt": "2026-12-08T06:02:58.602306+00:00"
+      "checkedAt": "2026-12-09T06:03:20.402438+00:00"
     },
     {
       "name": "NSA-UFO-FOIA",
@@ -225,35 +230,38 @@
       "extensions": {
         ".pdf": 64
       },
-      "checkedAt": "2026-12-08T06:04:19.681001+00:00"
+      "checkedAt": "2026-12-09T06:04:40.978054+00:00"
     },
     {
       "name": "National-Archives-UAP-Bulk",
-      "totalFiles": 145036,
-      "verifiedProcessedFiles": 144977,
-      "outputFiles": 151659,
+      "totalFiles": 147923,
+      "verifiedProcessedFiles": 146885,
+      "outputFiles": 151922,
       "processingComplete": false,
       "outputReadErrors": 0,
       "extensions": {
         ".gif": 132,
         ".jp2": 50755,
         ".jpg": 84979,
+        ".mp3": 38,
+        ".mp4": 34,
+        ".pdf": 2815,
         ".tif": 9020,
         ".tiff": 150
       },
-      "checkedAt": "2026-12-07T12:05:40.664735+00:00"
+      "checkedAt": "2026-12-08T20:00:11.410123+00:00"
     },
     {
       "name": "National-Archives-of-Australia-UFO",
-      "totalFiles": 4,
-      "verifiedProcessedFiles": 4,
+      "totalFiles": 5,
+      "verifiedProcessedFiles": 5,
       "outputFiles": 624,
       "processingComplete": true,
       "outputReadErrors": 0,
       "extensions": {
-        ".jpg": 4
+        ".jpg": 5
       },
-      "checkedAt": "2026-12-08T06:05:30.569166+00:00"
+      "checkedAt": "2026-12-09T06:07:27.291225+00:00"
     },
     {
       "name": "Rice-Archive-of-the-Impossible",
@@ -266,7 +274,7 @@
         ".mp4": 52,
         ".pdf": 7
       },
-      "checkedAt": "2026-12-08T06:01:52.622786+00:00"
+      "checkedAt": "2026-12-09T06:02:09.734962+00:00"
     },
     {
       "name": "Skywatcher-HQ",
@@ -278,7 +286,7 @@
       "extensions": {
         ".mp4": 8
       },
-      "checkedAt": "2026-12-08T05:59:55.231389+00:00"
+      "checkedAt": "2026-12-09T06:00:03.589513+00:00"
     },
     {
       "name": "Steven-Greer-Document-Library",
@@ -291,19 +299,19 @@
         ".docx": 14,
         ".pdf": 129
       },
-      "checkedAt": "2026-12-08T07:00:23.390709+00:00"
+      "checkedAt": "2026-12-09T07:02:41.481255+00:00"
     },
     {
       "name": "Tridactyls",
-      "totalFiles": 22,
-      "verifiedProcessedFiles": 22,
+      "totalFiles": 3,
+      "verifiedProcessedFiles": 3,
       "outputFiles": 22,
       "processingComplete": true,
       "outputReadErrors": 0,
       "extensions": {
-        ".pdf": 22
+        ".pdf": 3
       },
-      "checkedAt": "2026-10-27T18:20:42.876348+00:00"
+      "checkedAt": "2026-12-08T17:53:10.048675+00:00"
     },
     {
       "name": "UAP-Gerb",
@@ -315,7 +323,7 @@
       "extensions": {
         ".mp4": 72
       },
-      "checkedAt": "2026-12-08T06:04:29.768495+00:00"
+      "checkedAt": "2026-12-09T06:05:21.354714+00:00"
     },
     {
       "name": "UPDB-BAASS",
@@ -351,7 +359,7 @@
       "extensions": {
         ".gz": 1
       },
-      "checkedAt": "2026-12-08T06:03:34.205007+00:00"
+      "checkedAt": "2026-12-09T06:04:51.027016+00:00"
     },
     {
       "name": "UPDB-MUFON",
@@ -364,7 +372,7 @@
         ".gz": 1,
         ".json": 94762
       },
-      "checkedAt": "2026-12-08T08:21:01.056930+00:00"
+      "checkedAt": "2026-12-09T08:28:18.775107+00:00"
     },
     {
       "name": "UPDB-NICAP",
@@ -376,7 +384,7 @@
       "extensions": {
         ".gz": 1
       },
-      "checkedAt": "2026-12-08T06:51:29.867724+00:00"
+      "checkedAt": "2026-12-09T07:02:16.154527+00:00"
     },
     {
       "name": "UPDB-NIDS",
@@ -412,7 +420,7 @@
       "extensions": {
         ".gz": 1
       },
-      "checkedAt": "2026-12-08T06:02:38.305815+00:00"
+      "checkedAt": "2026-12-09T06:03:20.401315+00:00"
     },
     {
       "name": "UPDB-UKTNA",
@@ -424,7 +432,7 @@
       "extensions": {
         ".gz": 1
       },
-      "checkedAt": "2026-12-08T06:28:57.236597+00:00"
+      "checkedAt": "2026-12-09T06:33:00.048290+00:00"
     },
     {
       "name": "War-Gov-PURSUE",
@@ -437,7 +445,7 @@
         ".mp4": 152,
         ".pdf": 339
       },
-      "checkedAt": "2026-12-08T07:09:46.641881+00:00"
+      "checkedAt": "2026-12-09T07:11:08.353445+00:00"
     },
     {
       "name": "Weaponized-Podcast",
@@ -449,7 +457,7 @@
       "extensions": {
         ".mp4": 176
       },
-      "checkedAt": "2026-12-08T06:59:57.852575+00:00"
+      "checkedAt": "2026-12-09T07:01:50.640053+00:00"
     },
     {
       "name": "Whitepapers",
@@ -462,7 +470,7 @@
         ".jpeg": 1,
         ".pdf": 6
       },
-      "checkedAt": "2026-12-08T05:59:50.139560+00:00"
+      "checkedAt": "2026-12-09T05:59:58.526510+00:00"
     },
     {
       "name": "WikiLeaks-UFO",
@@ -474,7 +482,7 @@
       "extensions": {
         ".html": 13
       },
-      "checkedAt": "2026-12-08T06:01:22.113725+00:00"
+      "checkedAt": "2026-12-09T06:01:29.339892+00:00"
     },
     {
       "name": "Americans-for-Safe-Aerospace",
@@ -486,7 +494,7 @@
       "extensions": {
         ".html": 44
       },
-      "checkedAt": "2026-12-08T06:03:08.709764+00:00"
+      "checkedAt": "2026-12-09T06:03:30.472272+00:00"
     },
     {
       "name": "NARCAP",
@@ -499,7 +507,7 @@
         ".html": 11,
         ".pdf": 51
       },
-      "checkedAt": "2026-12-08T06:03:18.962104+00:00"
+      "checkedAt": "2026-12-09T06:03:45.555957+00:00"
     },
     {
       "name": "Vatican",
@@ -512,7 +520,7 @@
         ".html": 8,
         ".pdf": 6
       },
-      "checkedAt": "2026-12-08T06:01:32.192569+00:00"
+      "checkedAt": "2026-12-09T06:01:44.500613+00:00"
     }
   ]
 }
